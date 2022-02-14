@@ -60,7 +60,11 @@ Luego de modeladas la base de datos resultante está formada por 27.750 observac
 
 ## Procedimiento paso a paso
 
-El siguiente es el procedimiento para replicar el analísis con una base actualizada
+El siguiente es el procedimiento para replicar el analísis con una base actualizada utilizando R como software para la carga y limpieza
 
 1. Descargar la base actualizada en formato csv. desde [Ask A Manager Salary Survey 2021](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)
-2.
+2. Cargar y realizar una limpieza preliminar de la base y la variable "Country" utilizando el script [1_carga y limpieza.R](https://github.com/mauroverssi/visualizacion-storytelling/blob/ce3bbaa3620244ad072ce011a8ec71538196e675/dashboard2/1_carga%20y%20limpieza.R)
+3. Realizar una limpieza general de la variable estado utilizando el script [2_Limpieza_estado.R](https://github.com/mauroverssi/visualizacion-storytelling/blob/ce3bbaa3620244ad072ce011a8ec71538196e675/dashboard2/2_Limpieza_estado.R)
+4. Cargar las funciones contenidas en el script [3_city.R](https://github.com/mauroverssi/visualizacion-storytelling/blob/ce3bbaa3620244ad072ce011a8ec71538196e675/dashboard2/3_city.R) para utilizar places de Google Maps para hacer una limpieza general de las variables país, estado y ciudad. 
+5. Utilizar el script [4_Direcciones_limpias.R](https://github.com/mauroverssi/visualizacion-storytelling/blob/bae26422b6cc37272c52be28c75dd18b36f02f70/dashboard2/4_Direcciones_limpias.R) para terminar de limpiar los campos de ciudad, país y estado. 
+6. Aplicar este último script [5_Ingresos_a_pesos_colombianos.R](https://github.com/mauroverssi/visualizacion-storytelling/blob/bae26422b6cc37272c52be28c75dd18b36f02f70/dashboard2/5_Ingresos_a_pesos_colombianos.R) para convertir los salarios y compensaciones a pesos colombianos (actualizar los tipos de cambio) y generar la columna de ingresos totales. Además este script creara un archivo final en .csv que se podrá cargar en Google Data Studio y así actualizar el dashboard. 
