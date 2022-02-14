@@ -62,5 +62,5 @@ Luego de modeladas la base de datos resultante está formada por 27.750 observac
 
 El siguiente es el procedimiento para replicar el analísis con una base actualizada
 
-1- Descargar la base actualizada en formato csv. desde [Ask A Manager Salary Survey 2021](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)
-2- 
+1. Descargar la base actualizada en formato csv. desde [Ask A Manager Salary Survey 2021](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)
+2.
